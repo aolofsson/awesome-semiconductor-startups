@@ -183,6 +183,7 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 |[DeepSim](https://deepsim.io) | EDA | 2020 | US |AI-based thermal simulator for chip design |
 |[DeepX](https://deepx.ai) | AI | 2018 | KR |AI processors |
 |[DeGirum](https://degirum.ai) | AI | 2017 | US |AI platform for edge applications |
+|[Delos Data](https://delosdata.com) | NETWORKING | 2025 | US |Data interface silicon and servers for low-latency AI inference networks |
 |[Denpaflux](https://denpaflux.com) | EDA | 2022 | DE |EMC analysis platform for design engineering teams |
 |[DensityAI](https://densityai.com) | AI | 2025 | US |Full-stack AI inference chips and systems |
 |[Deteqt](https://deteqt.tech) | SENSORS | 2023 | AU |Diamond-on-silicon quantum magnetometer chips |
@@ -225,6 +226,7 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 |[Forefrontrf](https://forefrontrf.com) | RF | 2020 | GB |Wireless communication devices |
 |[Fractal Semiconductor](https://fractalsemi.com) | MFG | 2026 | US |AI models for chip manufacturing process development |
 |[Fractile](https://fractile.ai) | AI | 2022 | GB |AI accelerator for LLMs |
+|[Fricxel](https://fricxel.com) | EDA | 2025 | US |AI-native electromagnetic simulation and synthesis for RF components |
 |[Furiosa](https://furiosa.ai) | AI | 2017 | KR |AI coprocessors |
 |[Gemesys](https://gemesys.tech) | AI | 2021 | DE |Analog AI processors |
 |[Generation Alpha Transistor](https://generation-alpha-transistor.com) | EDA | 2024 | US |Circuit & Layout GUI Copilot |
