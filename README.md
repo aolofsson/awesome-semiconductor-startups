@@ -357,7 +357,6 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 |[Powerlattice](https://powerlatticeinc.com) | ANALOG | 2023 | US |Power delivery chiplets for AI processors |
 |[PQShield](https://pqshield.com) | QUANTUM | 2018 | GB |Post-quantum Cryptography Co-processor |
 |[PragmatiC](https://pragmaticsemi.com) | MFG | 2010 | GB |Manufacturer of low-cost flexible integrated circuits |
-|[Precision Innovations](https://precisioninno.com) | EDA | 2019 | US |Developing and supporting OpenROAD |
 |[Primemas](https://primemas.com) | CHIPLETS | 2023 | US |Platform for rapid SoC system development |
 |[proteanTecs](https://proteantecs.com) | ANALOG | 2017 | IL |Analytics platform for advanced chip design |
 |[PseudolithIC](https://pseudolithic.com) | MFG | 2019 | US |Integration process for RF applications |
@@ -563,8 +562,8 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 |Blue Cheetah Analog | CHIPLETS | US | Tenstorrent | 2025 | NA | [Source](https://tenstorrent.com/vision/tenstorrent-acquires-blue-cheetah-analog-design) |
 |BrainChip | AI | AU | SPAC | 2015 | NA | [Source](https://www.businessnews.com.au/article/BrainChip-makes-strong-ASX-debut) |
 |BridgeCo | RF | US | SMSC | 2011 | 40 | [Source](https://www.sec.gov/Archives/edgar/data/93384/000114036111028972/ex99_1.htm) |
-|Butterfly VLSI | RF | IL | Texas Instruments | 1999 | 50 | [Source](https://www.eetimes.com/ti-to-acquire-butterfly-vlsi/) |
 |bTendo | MEMS | IL | STMicroelectronics | 2012 | NA | [Source](https://www.sec.gov/Archives/edgar/data/932787/000094787112000690/ss156021_6k.htm) |
+|Butterfly VLSI | RF | IL | Texas Instruments | 1999 | 50 | [Source](https://www.eetimes.com/ti-to-acquire-butterfly-vlsi/) |
 |C2i Semiconductors | ANALOG | IN | Infineon | 2026 | NA | [Source](https://www.infineon.com/press-release/2026/infpr202608-129) |
 |Caliopa | PHOTONICS | BE | Huawei | 2013 | NA | [Source](https://www.lightwaveonline.com/business/mergers-acquisitions/article/16658193/huawei-buys-silicon-photonics-startup-caliopa) |
 |Calxeda | HPC | US | Shutdown | 2013 | 0 | [Source](https://semiengineering.com/chip-startup-shuts-doors/) |
@@ -684,6 +683,7 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 |Peregrine Semiconductor | RF | US | IPO | 2012 | 450 | [Source](https://www.sec.gov/Archives/edgar/data/880177/000119312512344077/d118905d424b4.htm) |
 |Pharrowtech | RF | BE | Shutdown | 2025 | 0 | [Source](https://bits-chips.com/article/its-the-end-of-the-line-for-pharrowtech/) |
 |Picochip | RF | GB | Mindspeed | 2012 | 52 | [Source](https://www.sec.gov/Archives/edgar/data/1224370/000119312512008950/d280395dex991.htm) |
+|Precision Innovations | EDA | US | Siemens | 2026 | NA | [Source](https://news.siemens.com/en-us/siemens-to-acquire-precision-innovations/) |
 |PrimeSense | SENSORS | IL | Apple | 2013 | 350 | [Source](https://techcrunch.com/2013/11/24/apple-primesense-acquisition-confirmed) |
 |Provigent | RF | IL | Broadcom | 2011 | 360 | [Source](https://en.globes.co.il/en/article-1000631723) |
 |Quantenna | RF | US | Onsemi | 2019 | 1070 | [Source](https://www.sec.gov/Archives/edgar/data/1097864/000119312519088528/d929418dex991.htm) |
