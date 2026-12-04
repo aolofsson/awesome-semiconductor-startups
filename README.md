@@ -175,6 +175,7 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 |[Codasip](https://codasip.com) | RISC-V | 2014 | DE |Supplier of RISC-V IP cores |
 |[Cognichip](https://cognichip.ai) | EDA | 2024 | US |AI platform for chip design |
 |[CopperPilot](https://copperpilot.ai) | EDA | 2025 | US |AI agent for circuit board design |
+|[CoreLab](https://corelabtech.com) | RISC-V | 2023 | SG |RISC-V processor IP and SoCs for AI and edge computing |
 |[Cornami](https://cornami.com) | HPC | 2011 | US |Acceleration for full homomorphic encryption |
 |[Cortisonic](https://cortisonic.com) | AI | 2025 | AU |Edge AI chips built from nanomechanical oscillators |
 |[Cyrillic](https://cyrillic.tech) | AI | 2024 | IT |Perception system for physical AI |
