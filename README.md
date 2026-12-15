@@ -230,7 +230,7 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 |[Fricxel](https://fricxel.com) | EDA | 2025 | US |AI-native electromagnetic simulation and synthesis for RF components |
 |[Furiosa](https://furiosa.ai) | AI | 2017 | KR |AI coprocessors |
 |[Gemesys](https://gemesys.tech) | AI | 2021 | DE |Analog AI processors |
-|[Generation Alpha Transistor](https://generation-alpha-transistor.com) | EDA | 2024 | US |Circuit & Layout GUI Copilot |
+|[GenAlpha](https://gen-alpha.io) | ANALOG | 2024 | US |AI for Analog |
 |[Gigantor Technologies](https://gigantor.com) | AI | 2020 | US |Streaming CNN inference hardware for edge vision |
 |[Gowin](https://gowinsemi.com) | FPGA | 2014 | CN |FPGA chip products |
 |[Gyrfalcon](https://gyrfalcontech.ai) | AI | 2017 | US |Low-power AI accelerator chips |
